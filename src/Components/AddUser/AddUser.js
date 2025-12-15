@@ -93,7 +93,7 @@ function AddUser() {
               <div className="card-body">
                 <h2 className="text-center mb-4">Add Artisan</h2>
                 <form onSubmit={handleSubmit}>
-                  {/* Name */}
+              
                   <div className="mb-3">
                     <input
                       type="text"
@@ -106,7 +106,7 @@ function AddUser() {
                     {errors.name && <small className="text-danger">{errors.name}</small>}
                   </div>
 
-                  {/* Email */}
+               
                   <div className="mb-3">
                     <input
                       type="email"
@@ -132,7 +132,7 @@ function AddUser() {
                     {errors.phoneNumber && <small className="text-danger">{errors.phoneNumber}</small>}
                   </div>
 
-                  {/* Password */}
+                
                   <div className="mb-3">
                     <input
                       type="password"
@@ -145,7 +145,6 @@ function AddUser() {
                     {errors.password && <small className="text-danger">{errors.password}</small>}
                   </div>
 
-                  {/* Confirm Password */}
                   <div className="mb-3">
                     <input
                       type="password"
